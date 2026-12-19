@@ -18,22 +18,23 @@
       "Gaming",
       "Cozy Nights",
       "Tech Gadgets",
-      "Fitness & Sports",
-      "Outdoor & Travel"
+      "Outdoor & Travel",
+      "Fitness & Sports"
     ],
     "hates": [
       "Scented Candles",
       "Clutter / Knickknacks",
       "Perfume / Fragrance",
+      "Crew Socks",
       "Extra Mugs"
     ],
     "owns": [
       "Mechanical Keyboard",
-      "Wireless Earbuds",
-      "Gaming Console"
+      "Gaming Console",
+      "Wireless Earbuds"
     ],
-    "likes_text": "Gaming, Cozy Nights, Tech Gadgets, Fitness & Sports, Outdoor & Travel",
-    "hates_text": "Scented Candles, Clutter / Knickknacks, Perfume / Fragrance, Extra Mugs, no jewelry, i already have a ps5",
-    "owns_text": "Mechanical Keyboard, Wireless Earbuds, Gaming Console"
+    "likes_text": "Gaming, Cozy Nights, Tech Gadgets, Outdoor & Travel, Fitness & Sports, vinyl records, dvd players",
+    "hates_text": "Scented Candles, Clutter / Knickknacks, Perfume / Fragrance, Crew Socks, Extra Mugs, plushies",
+    "owns_text": "Mechanical Keyboard, Gaming Console, Wireless Earbuds, ps5, nintendo switch, airpods"
   }
 }
