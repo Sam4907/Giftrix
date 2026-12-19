@@ -1,0 +1,14 @@
+[
+  {"id": "g1", "title": "Weighted sherpa throw blanket", "desc": "soft winter blanket for couch lounging"},
+  {"id": "g2", "title": "Signed indie paperback + brass bookmark", "desc": "literary fiction book and reading accessory"},
+  {"id": "g3", "title": "Stoneware matcha bowl & whisk set", "desc": "ceramic tea preparation kit for matcha"},
+  {"id": "g4", "title": "Double-wall insulated travel tumbler", "desc": "spill-proof thermal cup for hot or iced drinks"},
+  {"id": "g5", "title": "Lay-flat dot-grid notebook + gel pens", "desc": "stationery journal for notes and sketching"},
+  {"id": "g6", "title": "Limited-run print from a local illustrator", "desc": "small-batch indie wall art print"},
+  {"id": "g7", "title": "Extended stitched desk mat", "desc": "large gaming and workspace mousepad"},
+  {"id": "g8", "title": "Warm clip-on monitor light bar", "desc": "minimalist desk lamp with glare-free lighting"},
+  {"id": "g9", "title": "Single-origin whole-bean tasting flight", "desc": "specialty coffee beans for espresso or pour-over"},
+  {"id": "g10", "title": "Compact GaN fast-charging brick", "desc": "small high-wattage USB-C tech charger"},
+  {"id": "g11", "title": "Slim anodized aluminum cardholder", "desc": "minimalist wallet for cards and cash"},
+  {"id": "g12", "title": "Scented soy candle & reed diffuser", "desc": "home fragrance wax candle and room scent"}
+]

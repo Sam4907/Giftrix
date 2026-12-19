@@ -1,0 +1,39 @@
+{
+  "maya": {
+    "name": "Maya",
+    "likes_text": "cozy winter evenings, reading fiction, matcha and tea rituals, stoneware mugs, journaling, indie art",
+    "hates_text": "strong synthetic scents, candles, perfumes, clutter, plastic knickknacks, loud gadgets",
+    "owns_text": "kindle e-reader, wireless earbuds"
+  },
+  "rohan": {
+    "name": "Rohan",
+    "likes_text": "PC gaming, clean desk setup, specialty coffee and espresso, minimalist tech, hoodies",
+    "hates_text": "sugary snacks, chocolates, extra mugs, novelty gag gifts, crew socks",
+    "owns_text": "mechanical keyboard"
+  },
+  "hugo": {
+    "name": "Hugo",
+    "circle": "Winter Crew",
+    "likes": [
+      "Gaming",
+      "Cozy Nights",
+      "Tech Gadgets",
+      "Fitness & Sports",
+      "Outdoor & Travel"
+    ],
+    "hates": [
+      "Scented Candles",
+      "Clutter / Knickknacks",
+      "Perfume / Fragrance",
+      "Extra Mugs"
+    ],
+    "owns": [
+      "Mechanical Keyboard",
+      "Wireless Earbuds",
+      "Gaming Console"
+    ],
+    "likes_text": "Gaming, Cozy Nights, Tech Gadgets, Fitness & Sports, Outdoor & Travel",
+    "hates_text": "Scented Candles, Clutter / Knickknacks, Perfume / Fragrance, Extra Mugs, no jewelry, i already have a ps5",
+    "owns_text": "Mechanical Keyboard, Wireless Earbuds, Gaming Console"
+  }
+}

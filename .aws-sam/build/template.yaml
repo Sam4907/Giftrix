@@ -1,0 +1,26 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Transform: AWS::Serverless-2016-10-31
+Description: Giftrix - Zero-Spoiler Gift Predict-o-Meter
+Globals:
+  Function:
+    Timeout: 10
+    Runtime: python3.12
+Resources:
+  GiftrixScoreFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      CodeUri: GiftrixScoreFunction
+      Handler: app.lambda_handler
+      Events:
+        ScoreApi:
+          Type: Api
+          Properties:
+            Path: /score
+            Method: post
+        OptionsApi:
+          Type: Api
+          Properties:
+            Path: /score
+            Method: options
+    Metadata:
+      SamResourceId: GiftrixScoreFunction
